@@ -17,11 +17,6 @@ const LoginPage = () => {
   };
 
     console.log( "User Form",form);
-
-
-
-
-
   return (
     <div className="login-page">
       <div className="login-box">

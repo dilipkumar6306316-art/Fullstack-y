@@ -8,13 +8,12 @@ const Allroutes = ()=>{
 
     return(
         <>
-        <BrowserRouter>
         <Routes  >
         <Route path='/login' element={<LoginPage />} />
         <Route path='/register' element={<SignInPage />} />
         <Route path='/' element={<Home />} />
         </Routes>
-        </BrowserRouter>
+    
         </>
     )
 }
